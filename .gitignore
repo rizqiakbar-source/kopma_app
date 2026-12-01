@@ -1,0 +1,20 @@
+# Composer dependencies
+/vendor/
+
+# Runtime upload & backup files (preserve folder structure and default assets)
+/frontend/assets/backups/*
+!/frontend/assets/backups/.gitkeep
+/frontend/assets/uploads/bukti_transfer/*
+!/frontend/assets/uploads/bukti_transfer/.gitkeep
+/frontend/assets/uploads/profil/*
+!/frontend/assets/uploads/profil/.gitkeep
+/frontend/assets/uploads/qrcode/*
+!/frontend/assets/uploads/qrcode/.gitkeep
+!/frontend/assets/uploads/qrcode/KOPMA-2026-0001.svg
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

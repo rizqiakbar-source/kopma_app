@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="bagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272a"/>
+      <stop offset="50%" stop-color="#18181b"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="goldCoffee" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <linearGradient id="beanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#542e13"/>
+      <stop offset="100%" stop-color="#261205"/>
+    </linearGradient>
+    <filter id="shadow8" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="4" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" rx="24" fill="url(#bg8)"/>
+
+  <!-- Pouch Kopi Matte Black Premium -->
+  <g filter="url(#shadow8)">
+    <!-- Badan Pouch Kopi -->
+    <path d="M 120 60 L 280 60 L 295 305 L 105 305 Z" fill="url(#bagGrad)"/>
+    <!-- Dasar Lipatan Bawah Pouch -->
+    <path d="M 105 305 Q 200 325 295 305 Q 200 315 105 305 Z" fill="#09090b"/>
+    <!-- Top Seal Strip -->
+    <line x1="120" y1="72" x2="280" y2="72" stroke="#3f3f46" stroke-width="3"/>
+  </g>
+
+  <!-- Aroma Valve Bulat (Degassing Valve) -->
+  <circle cx="200" cy="100" r="10" fill="#27272a" stroke="#52525b" stroke-width="1.5"/>
+  <circle cx="200" cy="100" r="4" fill="#09090b"/>
+  <circle cx="197" cy="98" r="1" fill="#71717a"/>
+  <circle cx="203" cy="98" r="1" fill="#71717a"/>
+  <circle cx="200" cy="103" r="1" fill="#71717a"/>
+
+  <!-- Label Kraft / Gold Mewah -->
+  <g transform="translate(130, 125)">
+    <rect x="0" y="0" width="140" height="120" rx="6" fill="#1c1917" stroke="url(#goldCoffee)" stroke-width="1.5"/>
+    <rect x="4" y="4" width="132" height="112" rx="4" fill="none" stroke="url(#goldCoffee)" stroke-width="0.75" stroke-dasharray="3,1.5"/>
+
+    <text x="70" y="24" font-family="'Times New Roman', serif" font-size="9" font-weight="bold" fill="url(#goldCoffee)" text-anchor="middle" letter-spacing="1">FINE ROBUSTA</text>
+    <text x="70" y="44" font-family="system-ui, sans-serif" font-size="13" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">KOPI LAMPUNG</text>
+    
+    <line x1="25" y1="52" x2="115" y2="52" stroke="url(#goldCoffee)" stroke-width="1"/>
+
+    <text x="70" y="66" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#fbbf24" text-anchor="middle">PETIK MERAH PILIHAN</text>
+    <text x="70" y="78" font-family="system-ui, sans-serif" font-size="7" font-weight="500" fill="#a8a29e" text-anchor="middle">Single Origin · Dark Roast</text>
+
+    <!-- Binaan PMW CCED Polinela -->
+    <rect x="15" y="88" width="110" height="18" rx="9" fill="url(#goldCoffee)"/>
+    <text x="70" y="100" font-family="system-ui, sans-serif" font-size="7" font-weight="800" fill="#1c1917" text-anchor="middle">BINAAN PMW POLINELA</text>
+  </g>
+
+  <!-- Biji Kopi Sangrai di Dasar Pouch -->
+  <g transform="translate(200, 280)">
+    <!-- Biji 1 -->
+    <ellipse cx="-50" cy="15" rx="14" ry="9" fill="url(#beanGrad)" transform="rotate(-30 -50 15)"/>
+    <path d="M -53 7 Q -48 15 -53 23" stroke="#1c0d02" stroke-width="1.5" fill="none"/>
+
+    <!-- Biji 2 -->
+    <ellipse cx="-20" cy="22" rx="15" ry="10" fill="url(#beanGrad)" transform="rotate(20 -20 22)"/>
+    <path d="M -23 13 Q -17 22 -23 31" stroke="#1c0d02" stroke-width="1.5" fill="none"/>
+
+    <!-- Biji 3 -->
+    <ellipse cx="20" cy="20" rx="15" ry="10" fill="url(#beanGrad)" transform="rotate(-15 20 20)"/>
+    <path d="M 17 11 Q 23 20 17 29" stroke="#1c0d02" stroke-width="1.5" fill="none"/>
+
+    <!-- Biji 4 -->
+    <ellipse cx="50" cy="16" rx="13" ry="9" fill="url(#beanGrad)" transform="rotate(40 50 16)"/>
+    <path d="M 47 8 Q 52 16 47 24" stroke="#1c0d02" stroke-width="1.5" fill="none"/>
+  </g>
+
+  <!-- Badge Berat Bersih -->
+  <rect x="135" y="340" width="130" height="24" rx="12" fill="#27272a" stroke="url(#goldCoffee)" stroke-width="1"/>
+  <text x="200" y="356" font-family="system-ui, sans-serif" font-size="10" font-weight="800" fill="url(#goldCoffee)" text-anchor="middle">NETTO: 150 GRAM</text>
+</svg>

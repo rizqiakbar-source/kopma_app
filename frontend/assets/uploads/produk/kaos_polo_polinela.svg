@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="poloNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2a4a"/>
+      <stop offset="60%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+    <linearGradient id="collarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <filter id="shadow6" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="4" dy="14" stdDeviation="14" flood-color="#0f172a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" rx="24" fill="url(#bg6)"/>
+
+  <!-- Badan Kaos Polo Berkerah -->
+  <g filter="url(#shadow6)">
+    <!-- Siluet Kaos Polo -->
+    <path d="M 125 90 L 60 145 L 95 190 L 125 165 L 125 330 L 275 330 L 275 165 L 305 190 L 340 145 L 275 90 Z" fill="url(#poloNavy)"/>
+
+    <!-- Lengan Kaos Kiri & Kanan Bergaris Aksen Emas/Hijau -->
+    <path d="M 60 145 L 75 135 L 110 180 L 95 190 Z" fill="#0f172a" opacity="0.3"/>
+    <path d="M 340 145 L 325 135 L 290 180 L 305 190 Z" fill="#0f172a" opacity="0.3"/>
+    <line x1="68" y1="156" x2="100" y2="185" stroke="#f59e0b" stroke-width="3"/>
+    <line x1="332" y1="156" x2="300" y2="185" stroke="#f59e0b" stroke-width="3"/>
+
+    <!-- Placket Kancing Tengah -->
+    <rect x="186" y="90" width="28" height="95" rx="3" fill="url(#collarGrad)"/>
+    <!-- Kancing Pearl -->
+    <circle cx="200" cy="118" r="4.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="200" cy="142" r="4.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="200" cy="166" r="4.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+
+    <!-- Kerah Polo (Collar) -->
+    <!-- Kerah Kiri -->
+    <path d="M 130 90 Q 165 105 186 130 L 195 90 Q 165 75 130 90 Z" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+    <!-- Kerah Kanan -->
+    <path d="M 270 90 Q 235 105 214 130 L 205 90 Q 235 75 270 90 Z" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  </g>
+
+  <!-- Bordir Komputer Logo Polinela di Dada Kiri -->
+  <g transform="translate(155, 148)">
+    <circle cx="0" cy="0" r="14" fill="#065f46" stroke="#f59e0b" stroke-width="1.5"/>
+    <polygon points="0,-9 7,-3 7,5 0,9 -7,5 -7,-3" fill="#f59e0b"/>
+    <text x="0" y="20" font-family="sans-serif" font-size="6" font-weight="bold" fill="#f59e0b" text-anchor="middle">POLINELA</text>
+  </g>
+
+  <!-- Label Hangtag Eksklusif -->
+  <g transform="translate(250, 195)" filter="url(#shadow6)">
+    <line x1="-10" y1="-25" x2="0" y2="0" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="-2" y="0" width="55" height="85" rx="4" fill="#ffffff" stroke="#e2e8f0"/>
+    <circle cx="25" cy="10" r="3" fill="#cbd5e1"/>
+    <text x="25" y="30" font-family="sans-serif" font-size="7" font-weight="800" fill="#0f2a4a" text-anchor="middle">OFFICIAL</text>
+    <text x="25" y="40" font-family="sans-serif" font-size="6" font-weight="700" fill="#10b981" text-anchor="middle">MERCHANDISE</text>
+    <line x1="6" y1="48" x2="44" y2="48" stroke="#e2e8f0"/>
+    <text x="25" y="60" font-family="sans-serif" font-size="6" font-weight="600" fill="#64748b" text-anchor="middle">100% COTTON</text>
+    <text x="25" y="70" font-family="sans-serif" font-size="6" font-weight="600" fill="#64748b" text-anchor="middle">LACOSTE PIQUE</text>
+  </g>
+
+  <!-- Badge Bawah -->
+  <rect x="110" y="348" width="180" height="26" rx="13" fill="#0f2a4a"/>
+  <text x="200" y="365" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#f59e0b" text-anchor="middle">BORDIR EMAS · PRE-WASHED</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg7" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="pouchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#78350f"/>
+      <stop offset="50%" stop-color="#92400e"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+    <linearGradient id="chocoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3e1b06"/>
+      <stop offset="100%" stop-color="#1f0c02"/>
+    </linearGradient>
+    <linearGradient id="bananaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <filter id="shadow7" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="4" dy="14" stdDeviation="14" flood-color="#451a03" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" rx="24" fill="url(#bg7)"/>
+
+  <!-- Standing Pouch Kemasan Keripik Pisang -->
+  <g filter="url(#shadow7)">
+    <!-- Badan Pouch -->
+    <path d="M 115 65 L 285 65 L 305 310 L 95 310 Z" fill="url(#pouchGrad)"/>
+    <!-- Lipatan Dasar Standing Pouch -->
+    <path d="M 95 310 Q 200 335 305 310 Q 200 320 95 310 Z" fill="#2d1202"/>
+    <!-- Zip Seal Top -->
+    <rect x="110" y="75" width="180" height="4" fill="rgba(255,255,255,0.3)"/>
+    <path d="M 108 85 L 118 85 L 113 90 Z" fill="#ffffff" opacity="0.6"/>
+  </g>
+
+  <!-- Banner Label Kemasan -->
+  <rect x="115" y="105" width="170" height="90" rx="8" fill="#ffffff" stroke="#fcd34d" stroke-width="2"/>
+  
+  <text x="200" y="125" font-family="system-ui, sans-serif" font-size="8.5" font-weight="800" fill="#b45309" text-anchor="middle" letter-spacing="1.5">KHAS LAMPUNG</text>
+  
+  <text x="200" y="148" font-family="'Arial Black', Impact, sans-serif" font-size="16" font-weight="900" fill="#451a03" text-anchor="middle">KERIPIK PISANG</text>
+  <text x="200" y="168" font-family="'Arial Black', Impact, sans-serif" font-size="14" font-weight="900" fill="#d97706" text-anchor="middle">COKELAT LUMER</text>
+  
+  <rect x="135" y="176" width="130" height="14" rx="7" fill="#fef3c7"/>
+  <text x="200" y="186" font-family="system-ui, sans-serif" font-size="7.5" font-weight="700" fill="#92400e" text-anchor="middle">100% PISANG KEPOK ASLI</text>
+
+  <!-- Ilustrasi Keripik Pisang Berlumur Cokelat -->
+  <g transform="translate(200, 245)">
+    <!-- Chip 1 -->
+    <ellipse cx="-35" cy="5" rx="28" ry="16" fill="url(#bananaGrad)" transform="rotate(-25 -35 5)"/>
+    <path d="M -55 -2 Q -35 15 -20 -3 Q -40 25 -55 -2 Z" fill="url(#chocoGrad)"/>
+
+    <!-- Chip 2 (Tengah Utama) -->
+    <ellipse cx="5" cy="-5" rx="36" ry="20" fill="url(#bananaGrad)" transform="rotate(15 5 -5)"/>
+    <path d="M -20 -15 Q 10 18 35 -5 Q 15 28 -20 -15 Z" fill="url(#chocoGrad)"/>
+
+    <!-- Chip 3 -->
+    <ellipse cx="40" cy="15" rx="26" ry="15" fill="url(#bananaGrad)" transform="rotate(-10 40 15)"/>
+    <path d="M 25 8 Q 45 25 55 12 Q 35 30 25 8 Z" fill="url(#chocoGrad)"/>
+  </g>
+
+  <!-- Badge Binaan PMW Polinela -->
+  <g transform="translate(200, 325)">
+    <rect x="-85" y="-12" width="170" height="24" rx="12" fill="#10b981"/>
+    <text x="0" y="4" font-family="system-ui, sans-serif" font-size="9" font-weight="800" fill="#ffffff" text-anchor="middle">PRODUK PMW POLINELA · 150g</text>
+  </g>
+</svg>

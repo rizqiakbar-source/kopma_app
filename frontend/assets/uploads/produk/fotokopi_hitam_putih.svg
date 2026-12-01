@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#e2e8f0"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="130%" height="130%"><feDropShadow dx="3" dy="10" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.16"/></filter>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <!-- Lembaran Belakang -->
+    <rect x="108" y="58" width="205" height="270" rx="6" fill="#cbd5e1"/>
+    <rect x="98" y="68" width="205" height="270" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <!-- Lembaran Utama -->
+    <rect x="88" y="78" width="205" height="270" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+    <!-- Garis Teks Dokumen -->
+    <rect x="112" y="106" width="90" height="10" rx="2" fill="#0f172a"/>
+    <rect x="112" y="132" width="156" height="6" rx="2" fill="#64748b"/>
+    <rect x="112" y="148" width="142" height="6" rx="2" fill="#64748b"/>
+    <rect x="112" y="164" width="156" height="6" rx="2" fill="#64748b"/>
+    <rect x="112" y="180" width="120" height="6" rx="2" fill="#64748b"/>
+    <rect x="112" y="206" width="156" height="6" rx="2" fill="#94a3b8"/>
+    <rect x="112" y="222" width="148" height="6" rx="2" fill="#94a3b8"/>
+    <rect x="112" y="238" width="130" height="6" rx="2" fill="#94a3b8"/>
+    <rect x="112" y="264" width="156" height="6" rx="2" fill="#cbd5e1"/>
+  </g>
+  <rect x="195" y="280" width="138" height="42" rx="10" fill="#0b132b"/>
+  <text x="264" y="306" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle">A4 · B&amp;W COPY</text>
+</svg>

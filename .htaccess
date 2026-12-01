@@ -1,0 +1,3 @@
+# Nonaktifkan Directory Listing di seluruh aplikasi
+Options -Indexes
+

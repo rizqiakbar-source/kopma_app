@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff5f5"/>
+      <stop offset="100%" stop-color="#fee2e2"/>
+    </linearGradient>
+    <linearGradient id="redPack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="70%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="paperEdge" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <filter id="shadow2" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="3" dy="14" stdDeviation="14" flood-color="#7f1d1d" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" rx="24" fill="url(#bg2)"/>
+
+  <!-- Tumpukan Rim Kertas 3D -->
+  <g filter="url(#shadow2)">
+    <!-- Ketebalan Rim Kertas (Samping) -->
+    <path d="M 80 250 L 320 250 L 320 280 L 80 280 Z" fill="url(#paperEdge)" stroke="#cbd5e1" stroke-width="1"/>
+    <!-- Garis helai kertas -->
+    <line x1="80" y1="260" x2="320" y2="260" stroke="#e2e8f0" stroke-width="1"/>
+    <line x1="80" y1="270" x2="320" y2="270" stroke="#cbd5e1" stroke-width="1"/>
+
+    <!-- Bagian Atas Kemasan Rim Merah -->
+    <rect x="75" y="80" width="250" height="175" rx="6" fill="url(#redPack)"/>
+  </g>
+
+  <!-- Pita Kuning Keemasan Diagonal -->
+  <path d="M 75 110 L 150 80 L 180 80 L 75 125 Z" fill="#facc15"/>
+
+  <!-- Logo SiDU Style -->
+  <g transform="translate(110, 100)">
+    <circle cx="28" cy="28" r="22" fill="#ffffff"/>
+    <path d="M 18 28 C 18 20, 38 20, 38 28 C 38 36, 18 36, 18 28" fill="#2563eb"/>
+    <text x="60" y="36" font-family="'Arial Black', Impact, sans-serif" font-size="28" font-weight="900" fill="#ffffff" letter-spacing="-1">SiDU</text>
+  </g>
+
+  <text x="200" y="165" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="2">MULTI PURPOSE PAPER</text>
+
+  <!-- Label Box Putih Tengah -->
+  <rect x="95" y="180" width="210" height="55" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  
+  <text x="135" y="215" font-family="'Arial Black', sans-serif" font-size="30" font-weight="900" fill="#b91c1c">A4</text>
+  
+  <line x1="180" y1="188" x2="180" y2="228" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <text x="200" y="202" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#0f172a">75 <tspan font-size="10" font-weight="600">GSM</tspan></text>
+  <text x="200" y="222" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#64748b">500 SHEETS (1 RIM)</text>
+
+  <!-- Badge Sertifikasi Bawah -->
+  <rect x="120" y="305" width="160" height="26" rx="13" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5"/>
+  <text x="200" y="322" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#b91c1c" text-anchor="middle">STANDAR LAPORAN PKL/TA</text>
+</svg>

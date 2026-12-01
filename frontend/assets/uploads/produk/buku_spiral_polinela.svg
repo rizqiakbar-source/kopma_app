@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="coverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f2a4a"/>
+      <stop offset="60%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="coilGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <filter id="shadow1" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="4" dy="12" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" rx="24" fill="url(#bg1)"/>
+
+  <!-- Bayangan & Badan Buku -->
+  <g filter="url(#shadow1)">
+    <!-- Halaman Kertas Belakang -->
+    <rect x="110" y="55" width="220" height="295" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="108" y="53" width="220" height="295" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <!-- Sampul Buku Depan -->
+    <rect x="105" y="50" width="220" height="295" rx="8" fill="url(#coverGrad)"/>
+    <!-- Pita Hijau Polinela -->
+    <path d="M 105 50 L 220 50 L 105 165 Z" fill="#10b981" opacity="0.9"/>
+  </g>
+
+  <!-- Garis Pola Geometris Cover -->
+  <path d="M 105 280 Q 215 220 325 290" stroke="rgba(255,255,255,0.15)" stroke-width="3" fill="none"/>
+  <path d="M 105 305 Q 215 245 325 315" stroke="rgba(255,255,255,0.12)" stroke-width="2" fill="none"/>
+
+  <!-- Logo Polinela Emblem -->
+  <circle cx="215" cy="140" r="32" fill="url(#goldGrad)" opacity="0.95"/>
+  <circle cx="215" cy="140" r="28" fill="#0f2a4a"/>
+  <path d="M 215 118 L 223 134 L 239 135 L 227 146 L 231 162 L 215 152 L 199 162 L 203 146 L 191 135 L 207 134 Z" fill="url(#goldGrad)"/>
+
+  <!-- Teks Judul Buku -->
+  <text x="215" y="200" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="1.5">BUKU CATATAN</text>
+  <text x="215" y="218" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="url(#goldGrad)" text-anchor="middle" letter-spacing="1">POLITEKNIK NEGERI LAMPUNG</text>
+  
+  <!-- Divider -->
+  <line x1="150" y1="230" x2="280" y2="230" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+
+  <!-- Keterangan Spesifikasi -->
+  <rect x="155" y="242" width="120" height="22" rx="11" fill="rgba(255,255,255,0.12)"/>
+  <text x="215" y="257" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#ffffff" text-anchor="middle">A5 · 50 LEMBAR SPIRAL</text>
+
+  <text x="215" y="325" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600" fill="rgba(255,255,255,0.6)" text-anchor="middle">OFFICIAL KOPMA MANDIRI</text>
+
+  <!-- Kawat Spiral Buku -->
+  <g>
+    <!-- Loop spiral berulang -->
+    <path d="M 95 65 Q 107 65 107 73 Q 107 81 95 81" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 90 Q 107 90 107 98 Q 107 106 95 106" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 115 Q 107 115 107 123 Q 107 131 95 131" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 140 Q 107 140 107 148 Q 107 156 95 156" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 165 Q 107 165 107 173 Q 107 181 95 181" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 190 Q 107 190 107 198 Q 107 206 95 206" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 215 Q 107 215 107 223 Q 107 231 95 231" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 240 Q 107 240 107 248 Q 107 256 95 256" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 265 Q 107 265 107 273 Q 107 281 95 281" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 290 Q 107 290 107 298 Q 107 306 95 306" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M 95 315 Q 107 315 107 323 Q 107 331 95 331" fill="none" stroke="url(#coilGrad)" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+</svg>
